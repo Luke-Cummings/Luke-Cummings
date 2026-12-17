@@ -207,6 +207,8 @@ def readme():
     d = DATA
     out = ["<!-- Made by tools/build.py from projects.json. To change this page, edit projects.json and run: python tools/build.py -->", ""]
     out += [f'<img src="assets/banner.svg" alt="{escape(d["name"])}. {escape(d["role"])}. {escape(" ".join(d["tagline"]))}" width="100%">', ""]
+    if d.get("website"):
+        out += [f'**Website: [{escape(d["website"].replace("https://", "").rstrip("/"))}]({escape(d["website"])})**', ""]
     out += ["## Projects", ""]
     for pr in d["projects"]:
         alt = f'{pr["name"]}: {" ".join(pr["line"])} {". ".join(pr["proof"])}.'

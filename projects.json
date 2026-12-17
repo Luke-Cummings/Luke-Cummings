@@ -64,5 +64,6 @@
   ],
   "how": null,
   "status": "",
-  "tests_note": "Tests run in GitHub Actions on Node 20, 22 and 24. Shift Swap also has 36 Playwright browser checks that I run locally."
+  "tests_note": "Tests run in GitHub Actions on Node 20, 22 and 24. Shift Swap also has 36 Playwright browser checks that I run locally.",
+  "website": "https://luke-cummings.github.io/"
 }

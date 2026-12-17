@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" alt="Luke Cummings. High school junior, future computer engineer. I build small, working apps and test them as I go." width="100%">
 
+**Website: [luke-cummings.github.io](https://luke-cummings.github.io/)**
+
 ## Projects
 
 <a href="https://github.com/Luke-Cummings/shift-swap">
