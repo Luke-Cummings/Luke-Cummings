@@ -1,6 +1,6 @@
 <!-- Made by tools/build.py from projects.json. To change this page, edit projects.json and run: python tools/build.py -->
 
-<img src="assets/banner.svg" alt="Luke Cummings. Computer engineering student at Collin College. I build small, working apps and test them as I go." width="100%">
+<img src="assets/banner.svg" alt="Luke Cummings. High school junior, future computer engineer. I build small, working apps and test them as I go." width="100%">
 
 ## Projects
 
@@ -34,7 +34,7 @@ A Node.js webhook service for local businesses, written as serverless functions 
 
 ## Right now
 
-- **Learning:** Harvard CS50x: C, Python, SQL
+- **Learning:** Harvard CS50x (C, Python, SQL), on my own
 - **Next:** C++, then my first CUDA programs on my RTX 4060
 - **Goal:** an AI inference engine in C++ and CUDA
 - **How I learn:** I build with AI pair-programming, then work through every line until I can explain it.

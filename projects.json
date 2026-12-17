@@ -1,6 +1,6 @@
 {
   "name": "Luke Cummings",
-  "role": "Computer engineering student at Collin College",
+  "role": "High school junior, future computer engineer",
   "tagline": [
     "I build small, working apps",
     "and test them as I go."
@@ -47,7 +47,7 @@
   "now": [
     [
       "Learning",
-      "Harvard CS50x: C, Python, SQL"
+      "Harvard CS50x (C, Python, SQL), on my own"
     ],
     [
       "Next",
