@@ -1,0 +1,68 @@
+{
+  "name": "Luke Cummings",
+  "role": "Computer engineering student at Collin College",
+  "tagline": [
+    "I build small, working apps",
+    "and test them as I go."
+  ],
+  "linkedin": "",
+  "projects": [
+    {
+      "slug": "shift-swap",
+      "name": "Shift Swap",
+      "line": [
+        "A shift-trading app",
+        "for hourly workers."
+      ],
+      "proof": [
+        "27 database tests",
+        "36 browser checks",
+        "Row-level security"
+      ],
+      "about": "Coworkers post a shift they can't work, someone picks it up, and the manager approves it, all from a phone. The rules (who can see a shift, who can approve it, what happens when two people grab the same shift at once) are enforced in PostgreSQL with row-level security, so a modified client can't bypass them.",
+      "stack": "JavaScript, PostgreSQL, Supabase, Playwright, GitHub Actions",
+      "repo": "https://github.com/Luke-Cummings/shift-swap",
+      "live": "https://luke-cummings.github.io/shift-swap/",
+      "art": "ticket"
+    },
+    {
+      "slug": "missed-call-bot",
+      "name": "Missed-Call Bot",
+      "line": [
+        "Texts back customers when",
+        "a business misses their call."
+      ],
+      "proof": [
+        "9 tests on Node 20, 22, 24",
+        "Checks Twilio signatures",
+        "Voicemail alerts"
+      ],
+      "about": "A Node.js webhook service for local businesses, written as serverless functions for Vercel (not deployed yet). When nobody answers, it texts the caller a booking link, alerts the owner, and records a voicemail. It rejects any request that isn't signed by Twilio, and it keeps working when texting fails.",
+      "stack": "Node.js, Twilio, Vercel, GitHub Actions",
+      "repo": "https://github.com/Luke-Cummings/missed-call-bot",
+      "live": "",
+      "art": "phone"
+    }
+  ],
+  "now": [
+    [
+      "Learning",
+      "Harvard CS50x: C, Python, SQL"
+    ],
+    [
+      "Next",
+      "C++, then my first CUDA programs on my RTX 4060"
+    ],
+    [
+      "Goal",
+      "an AI inference engine in C++ and CUDA"
+    ],
+    [
+      "How I learn",
+      "I build with AI pair-programming, then work through every line until I can explain it."
+    ]
+  ],
+  "how": null,
+  "status": "",
+  "tests_note": "Tests run in GitHub Actions on Node 20, 22 and 24. Shift Swap also has 36 Playwright browser checks that I run locally."
+}
